@@ -1,5 +1,7 @@
 # Nurol Makina Ejder Yalçın 4x4 – 1:36 3D baskı maketi
 
+> **Baskı öncesi** · [Güncel parça ayarları ve 3MF dosyaları](BASKI.md). Aşağıdaki yön, destek veya kenarlık önerileri farklıysa güncel tabloyu kullanın.
+
 > **Uyarı:** Resmi olmayan bir hobi maketidir. Nurol Makina, SSB, MSB veya başka bir kurumla bağlantısı yoktur.
 > Ayrıntılar kamuya açık fotoğraflardan göz kararı oranlanmıştır; teknik referans değildir.
 
