@@ -44,7 +44,7 @@ Stand 173 x 86 mm.
 
 ## Printing
 
-0.4 mm nozzle, 0.12 mm layers, 3 walls, 15% infill, no supports. Every part fits a 180 x 180 mm bed.
+0.4 mm nozzle, 0.12 mm layers, 3 walls, 15% infill, supports on only for `1_alt_sase`, `3_teker_5adet`, off for all other parts ([BASKI.md](BASKI.md)). Every part fits a 180 x 180 mm bed.
 
 - Antennas are 1.5 mm, mirror arms 1.6 mm, handles 1.2 mm thick; take care when cleaning.
 - The barrel is very small (16.8 x 2.2 x 1.8 mm), add a brim.
@@ -139,7 +139,7 @@ Stand 173 x 86 mm.
 
 ## Baskı
 
-0,4 mm uç, 0,12 mm katman, 3 duvar, %15 dolgu, destek yok. Her parça 180 x 180 mm tablaya sığar.
+0,4 mm uç, 0,12 mm katman, 3 duvar, %15 dolgu, destek yalnız `1_alt_sase`, `3_teker_5adet` için açık, diğer parçalarda kapalı ([BASKI.md](BASKI.md)). Her parça 180 x 180 mm tablaya sığar.
 
 - Antenler 1,5 mm, ayna kolları 1,6 mm, tutamaklar 1,2 mm kalınlıktadır; temizlerken dikkat.
 - Namlu çok küçüktür (16,8 x 2,2 x 1,8 mm), kenarlık ekleyin.
