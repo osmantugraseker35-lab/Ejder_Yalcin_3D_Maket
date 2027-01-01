@@ -98,6 +98,10 @@ Used for reference only, not in the folder.
 - Summary in search results: 5.42 x 2.48 x 2.30 m (Army Recognition etc.; the page was not opened to verify)
 - [Commons: Nurol Ejder 4×4](https://commons.wikimedia.org/wiki/Category:Nurol_Ejder_4%C3%974): side, front and 3/4 photos
 
+## Credits
+
+Made by [osmantugraseker35-lab](https://github.com/osmantugraseker35-lab) and [Slimoo-Official](https://github.com/Slimoo-Official).
+
 ## License
 
 Code is MIT (`LICENSE`), models and images are CC BY 4.0 (`LICENSE-MODELS`).
@@ -192,6 +196,10 @@ Yalnız bakmak için kullanıldı, klasörde yoktur.
 - [Wikipedia: Nurol Ejder](https://en.wikipedia.org/wiki/Nurol_Ejder): yuvarlatılmış boy 5,4 m, en 2,5 m, yükseklik 2,3 m
 - Arama sonuçlarındaki özet: 5,42 x 2,48 x 2,30 m (Army Recognition vb.; sayfa açılıp doğrulanmadı)
 - [Commons: Nurol Ejder 4×4](https://commons.wikimedia.org/wiki/Category:Nurol_Ejder_4%C3%974): yan, ön ve 3/4 fotoğraflar
+
+## Emeği geçenler
+
+Yapanlar: [osmantugraseker35-lab](https://github.com/osmantugraseker35-lab) ve [Slimoo-Official](https://github.com/Slimoo-Official).
 
 ## Lisans
 
